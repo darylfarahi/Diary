@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude domain="sharedpref" path="diary_lock.xml" />
+    <exclude domain="file" path="entries" />
+    <exclude domain="file" path="images" />
+</full-backup-content>
